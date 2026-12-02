@@ -3,7 +3,7 @@
 **How I turned a pile of linked spreadsheets into one checked Excel file**
 
 By **John Winsome Munar**, Master Mariner
-[trozovka.github.io](https://trozovka.github.io) · [GitHub](https://github.com/Trozovka)
+[captainmunar.com](https://captainmunar.com) · [GitHub](https://github.com/Trozovka)
 
 ---
 
@@ -253,7 +253,7 @@ match them.
 **About the author.** John Winsome Munar is a Master Mariner who builds
 practical software for seafarers, including WX weather apps for slow ship internet,
 PocketMOB Alert (man-overboard alarm), PocketVDR (voyage data recorder) and OpenCPN
-GPS Server. More at [trozovka.github.io](https://trozovka.github.io).
+GPS Server. More at [captainmunar.com](https://captainmunar.com).
 
 Text © 2026 John Winsome Munar. Shared under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
