@@ -251,7 +251,7 @@ match them.
 ---
 
 **About the author.** John Winsome Munar is a Master Mariner who builds
-practical software for seafarers, including WX weather apps for slow ship internet,
+practical software for seafarers, including WX weather apps for slow internet at sea,
 PocketMOB Alert (man-overboard alarm), PocketVDR (voyage data recorder) and OpenCPN
 GPS Server. More at [captainmunar.com](https://captainmunar.com).
 
