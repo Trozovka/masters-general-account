@@ -10,8 +10,7 @@ By **John Winsome Munar**, Master Mariner
 Every month the Master sends the office a general account: crew wages, allotments
 to families, cash advances, bonded store sales, allowances paid in cash, and the
 cash left in the safe. Most companies give you an Excel form for it. Most Masters
-then build their own helper files around that form, because the form alone does
-not help you get the numbers right.
+then build their own helper files around that form.
 
 I did the same for years. My helper files grew until they caused more mistakes
 than they prevented. This page explains what was wrong, what I changed, and the
@@ -209,11 +208,9 @@ data into the new file, and require every line to match the old result **to the
 cent**. Wages, incomes, allotments, bonded, cash advances, the commission and the
 final cash balance.
 
-It matched on every line. Along the way the checks also showed two things the old
+It matched on every line. Along the way the checks also showed something the old
 files had hidden: a crew member who left owing money (I had planted that one on
-purpose, to see if it would be caught), and two parts of the company form that
-disagreed with each other about that same person. Both would have been caught
-before sending.
+purpose, to see if it would be caught). It would have been caught before sending.
 
 ## 11. The Excel functions I used
 
@@ -251,9 +248,9 @@ match them.
 ---
 
 **About the author.** John Winsome Munar is a Master Mariner who builds
-practical software for seafarers, including WX weather apps for slow internet at sea,
-PocketMOB Alert (man-overboard alarm), PocketVDR (voyage data recorder) and OpenCPN
-GPS Server. More at [captainmunar.com](https://captainmunar.com).
+software for seafarers, including WX weather apps for slow internet at sea,
+PocketMOBAlert (man-overboard alarm), PocketVDR (voyage data recorder) and GPS Server
+for OpenCPN. More at [captainmunar.com](https://captainmunar.com).
 
 Text © 2026 John Winsome Munar. Shared under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
